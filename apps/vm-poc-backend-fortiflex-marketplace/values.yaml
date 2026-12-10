@@ -57,8 +57,8 @@ env:
   APP_CONFIG_DIR: "/data/app/config"
   EA_SESSION_TTL_HOURS: "72"
   EA_MIN_FREE_MB: "300"
-  FORTIAIGATE_BASE_URL: "https://fortiaigate.fortinetcloudcse.com/v1/responses"
-  FORTIAIGATE_MODEL: "gpt-4o-mini"
+  FORTIAIGATE_BASE_URL: "https://fortiaigate-v802.fortinetcloudcse.com/ai/openai/v1/responses"
+  FORTIAIGATE_MODEL: "openai-gpt-5.4-mini"
 
 envFromSecret: fortiflex-marketplace-fortiaigate
 
